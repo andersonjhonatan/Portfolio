@@ -31,7 +31,7 @@ import unidadeCurricular from '@/public/certificados/UC-2fdbb2be-e8e2-4969-9d9f-
 
 const whatsappNumber = '5587991104152'
 const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Olá, Anderson. Vi seu portfólio e gostaria de conversar.')}`
-const k2SiteUrl = 'https://k2-tech.vercel.app'
+const treskSiteUrl = 'https://www.tresktecnologia.com.br'
 const diplomaPublico = '/certificados/diploma-cruzeiro-do-sul.svg'
 
 const socialLinks = [
@@ -129,8 +129,8 @@ export default function PortfolioSite() {
               <button className="gateway-button gateway-button--primary" type="button" onClick={openPortfolio}>
                 Meu portfólio <FiArrowUpRight aria-hidden="true" />
               </button>
-              <a className="gateway-button gateway-button--secondary" href={k2SiteUrl} target="_blank" rel="noreferrer">
-                K2 Tech <FiArrowUpRight aria-hidden="true" />
+              <a className="gateway-button gateway-button--secondary" href={treskSiteUrl} target="_blank" rel="noreferrer">
+                TresK Tecnologia <FiArrowUpRight aria-hidden="true" />
               </a>
             </div>
 
@@ -168,8 +168,8 @@ export default function PortfolioSite() {
             <a href="#contato">Contato</a>
           </nav>
 
-          <a className="ref-k2-link" href={`${k2SiteUrl}/projetos`} target="_blank" rel="noreferrer">
-            K2 Tech <FiArrowUpRight aria-hidden="true" />
+          <a className="ref-k2-link" href={`${treskSiteUrl}/projetos`} target="_blank" rel="noreferrer">
+            TresK Tecnologia <FiArrowUpRight aria-hidden="true" />
           </a>
 
           <button
@@ -190,7 +190,7 @@ export default function PortfolioSite() {
             <a href="#formacao" onClick={closeMenu}>Formação</a>
             <a href="#qualificacoes" onClick={closeMenu}>Diploma & Certificados</a>
             <a href="#contato" onClick={closeMenu}>Contato</a>
-            <a href={`${k2SiteUrl}/projetos`} target="_blank" rel="noreferrer">Projetos K2 Tech</a>
+            <a href={`${treskSiteUrl}/projetos`} target="_blank" rel="noreferrer">Projetos TresK</a>
             <button type="button" onClick={closePortfolio}>Voltar para a entrada</button>
           </nav>
         )}
@@ -200,7 +200,7 @@ export default function PortfolioSite() {
         <section className="ref-hero">
           <div className="ref-hero-grid" aria-hidden="true" />
           <div className="ref-container ref-hero-content">
-            <div className="ref-pill"><span /> FULL STACK · CEO K2 TECH</div>
+            <div className="ref-pill"><span /> FULL STACK · CEO TRESK</div>
             <h1>Anderson<br /><strong>Jhonatan</strong></h1>
             <p>Desenvolvedor Full Stack com visão de produto, design e negócio. Crio experiências digitais que precisam funcionar bem, comunicar melhor e gerar valor.</p>
             <a href="#sobre" className="ref-primary-button">Conheça minha trajetória <FiArrowDownRight aria-hidden="true" /></a>
@@ -212,7 +212,7 @@ export default function PortfolioSite() {
           <div className="ref-container ref-facts-grid">
             <article><span>Formação</span><strong>Análise e Desenvolvimento de Sistemas</strong><small>Cruzeiro do Sul</small></article>
             <article><span>Especialização</span><strong>Full Stack</strong><small>Trybe · curso completo</small></article>
-            <article><span>Empresa</span><strong>CEO · K2 Tech</strong><small>Produto, web e experiências</small></article>
+            <article><span>Empresa</span><strong>CEO · TresK Tecnologia</strong><small>Produto, web e experiências</small></article>
             <article><span>Base</span><strong>Ibimirim · PE</strong><small>Brasil</small></article>
           </div>
         </section>
@@ -221,15 +221,15 @@ export default function PortfolioSite() {
           <div className="ref-container ref-about-layout">
             <div className="ref-about-photo">
               <Image src={ceoPortrait} alt="Anderson Jhonatan" fill sizes="(max-width: 860px) 100vw, 44vw" />
-              <div className="ref-photo-badge"><span>DESDE</span><strong>K2</strong><small>TECH</small></div>
+              <div className="ref-photo-badge"><span>DESDE</span><strong>TresK</strong><small>TECNOLOGIA</small></div>
             </div>
 
             <div className="ref-about-copy">
               <div className="ref-section-tag"><span>01</span> SOBRE MIM</div>
               <h2>Prazer,<br /><strong>sou Anderson.</strong></h2>
-              <p className="ref-about-lead">Desenvolvedor Full Stack, CEO e fundador da K2 Tech.</p>
+              <p className="ref-about-lead">Desenvolvedor Full Stack, CEO e fundador da TresK Tecnologia.</p>
               <p>Minha trajetória une desenvolvimento de software, direção visual e visão de produto. Gosto de entender o problema inteiro antes de pensar na tecnologia, porque uma boa solução precisa ser útil para quem usa e sustentável para quem mantém.</p>
-              <p>Hoje aplico essa visão na K2 Tech, criando sites, produtos digitais e experiências interativas com foco em qualidade, clareza, performance e identidade.</p>
+              <p>Hoje aplico essa visão na TresK Tecnologia, criando sites, produtos digitais e experiências interativas com foco em qualidade, clareza, performance e identidade.</p>
               <div className="ref-skill-pills">
                 {['React', 'Next.js', 'TypeScript', 'Node.js', 'APIs', 'MySQL', 'UX/UI', 'SEO'].map((skill) => <span key={skill}>{skill}</span>)}
               </div>
@@ -324,10 +324,10 @@ export default function PortfolioSite() {
           <div className="ref-container ref-k2-bridge-card">
             <div>
               <div className="ref-section-tag"><span>06</span> PROJETOS</div>
-              <h2>Os trabalhos comerciais<br /><strong>vivem na K2 Tech.</strong></h2>
+              <h2>Os trabalhos comerciais<br /><strong>vivem na TresK Tecnologia.</strong></h2>
               <p>Sites, sistemas, convites interativos e experiências digitais estão organizados no portfólio da empresa.</p>
             </div>
-            <a href={`${k2SiteUrl}/projetos`} target="_blank" rel="noreferrer">Ver projetos K2 Tech <FiArrowUpRight aria-hidden="true" /></a>
+            <a href={`${treskSiteUrl}/projetos`} target="_blank" rel="noreferrer">Ver projetos TresK <FiArrowUpRight aria-hidden="true" /></a>
           </div>
         </section>
 
